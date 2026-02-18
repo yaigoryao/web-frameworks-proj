@@ -1,0 +1,83 @@
+# Зависимости
+node_modules/
+
+# Результаты сборки
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Файлы среды и секреты
+.env
+.env.local
+.env.*.local
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Тестовые покрытия
+coverage/
+.nyc_output/
+
+# Директории IDE (замените на свою, если используете другую)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Временные файлы
+temp/
+tmp/
+
+# Файлы, создаваемые при запуске приложения
+*.pid
+*.seed
+*.pid.lock
+
+# Папки для кеша
+.eslintcache
+.stylelintcache
+*.log
+
+# Папки с отладочной информацией
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Файлы, специфичные для операционной системы
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Папка для документации (опционально)
+doc/
+docs/
+
+# Конфигурация, которая может содержать ключи (если не используется шаблон)
+# Но лучше хранить ключи в .env, который уже игнорируется
+*.key
+*.pem
+*.crt
+
+# Папки для тестов (если они генерируют временные файлы)
+test-results/
+junit.xml
+
+# Сборки для конкретных платформ (если есть)
+package-lock.json  # можно оставить, но обычно его коммитят; если не хотите — раскомментируйте
+# yarn.lock        # аналогично
+
+# При использовании yarn 2 (berry) и папки .yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
